@@ -86,6 +86,9 @@ function masteredPool(activePieces) {
 
 function buildDailyLists(dayKey) {
   // Keep the familiar opening routine, rotate the music daily.
+  // Temporary Beginner Pack review for grades 7 and 8, through January 8.
+  const beginnerPack = dayKey >= "2026-12-10" && dayKey <= "2027-01-08"
+    ? ["Beginner Pack"] : [];
   const sixth = [
     "Master Note",
     ...shuffledForDay(
@@ -103,13 +106,13 @@ function buildDailyLists(dayKey) {
     `${dayKey}|7|mastered|oct8`
   );
   const seventh = [
-    "Master Note", "Band Warm-Ups",
+    "Master Note", ...beginnerPack, "Band Warm-Ups",
     ...shuffledForDay([...seventhFocus, seventhRandom].filter(Boolean), `${dayKey}|7|order|oct8`),
     "Song Randomizer"
   ];
 
   const eighth = [
-    "Master Note",
+    "Master Note", ...beginnerPack,
     ...shuffledForDay(
       ["Jester Dance", "Alpha Squadron", "Mechanical Monsters",
        "To Conquer the Kraken", "Snakebite", "The Tempest", "In Darkest Night", "Valiance", "Harrowgate Festival", "Christmas Play Pack"],
