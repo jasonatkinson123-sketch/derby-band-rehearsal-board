@@ -19,8 +19,7 @@ const FULL_78_LIBRARY = [
   "The Tempest",
   "Valiance",
   "To Conquer the Kraken",
-  "Snakebite",
-  "In Darkest Night"
+  "Snakebite"
 ];
 
 const WEEKDAY_THEMES = [
@@ -99,7 +98,7 @@ function buildDailyLists(dayKey) {
 
   const seventhFocus = [
     "Snakebite", "Valiance",
-    "Harrowgate Festival", "Sleigh Ride", "Attack of the Rubber Chickens", "The Tempest", "In Darkest Night", "Christmas Play Pack"
+    "Harrowgate Festival", "Sleigh Ride", "Attack of the Rubber Chickens", "The Great Rubber Chicken Gallop", "The Tempest", "Christmas Play Pack"
   ];
   const seventhRandom = pickForDay(
     masteredPool([...seventhFocus, "Band Warm-Ups"]),
@@ -115,7 +114,7 @@ function buildDailyLists(dayKey) {
     "Master Note", ...beginnerPack,
     ...shuffledForDay(
       ["Jester Dance", "Alpha Squadron", "Mechanical Monsters",
-       "To Conquer the Kraken", "Snakebite", "The Tempest", "In Darkest Night", "Valiance", "Harrowgate Festival", "Christmas Play Pack"],
+       "To Conquer the Kraken", "Snakebite", "The Tempest", "Valiance", "Harrowgate Festival", "Christmas Play Pack"],
       `${dayKey}|8|order|oct8`
     ),
     "Song Randomizer"
