@@ -91,7 +91,7 @@ function buildDailyLists(dayKey) {
   const sixth = [
     "Master Note",
     ...shuffledForDay(
-      ["Power", "Dragon Slayer", "Alpha Squadron", "Jester Dance", "Mechanical Monsters", "The Tempest", "Midnight Madness", "Christmas Play Pack", "Shine", "Snakebite", "Falcon's Flight March", "Attack of the Rubber Chickens", "Valiance", "To Conquer the Kraken"],
+      ["Power", "Dragon Slayer", "Alpha Squadron", "Jester Dance", "Mechanical Monsters", "The Tempest", "Midnight Madness", "Christmas Play Pack", "Shine", "Snakebite", "Falcon's Flight March", "Attack of the Rubber Chickens", "Valiance", "To Conquer the Kraken", "Rise of the Bladesmith"],
       `${dayKey}|6|music|oct8`
     )
   ];
